@@ -14,7 +14,7 @@ const TabIcon = ({focused, icon, title}: any) => {
     return (
     <ImageBackground
     source={images.highlight}
-    className="flex flex-row w-full flex-1 min-w-20 min-h-10 mt-4 justify-center items-center rounded-full overflow-hidden"
+    className="flex flex-row w-full flex-1 min-w-24 min-h-16 mt-8 justify-center items-center rounded-full overflow-hidden "
     >
    <Image source={icon}
    tintColor="#151312" className='size-5'
@@ -25,7 +25,7 @@ const TabIcon = ({focused, icon, title}: any) => {
     
     )
 }return (
-    <View className="size-full justify-center items-center mt-4 rounded-full">
+    <View className="size-full justify-center items-center mt-8 rounded-full">
         <Image source={icon} tintColor= "#A8B5DB" className='size-5'/>
     </View>
 
@@ -38,7 +38,7 @@ const _Layout = () => {
     tabBarShowLabel: false,
     tabBarItemStyle:{
         width: '100%',
-        height: '100%',
+        height: 56,
         justifyContent: 'center',
         alignItems: 'center'
     },
@@ -47,6 +47,11 @@ const _Layout = () => {
         borderRadius: 50,
         marginHorizontal: 10,
         marginBottom: 36,
+        height: 70,
+        position: 'absolute',
+        overflow: 'hidden',
+        borderWidth: 1,
+        borderColor: '#0f0D23'
     }
    }}> 
     <Tabs.Screen
